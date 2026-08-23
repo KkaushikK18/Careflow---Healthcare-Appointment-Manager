@@ -1,6 +1,6 @@
 # Screenshot Checklist for README
 
-## Required Screenshots (Save in this folder)
+## All 11 Required Screenshots (Save in this folder)
 
 ### 1. landing-page.png
 - **Page**: Homepage (logged out)
@@ -52,24 +52,25 @@
 - **Show**: How beautiful the dark mode looks
 - **Notes**: Toggle to dark mode first (click theme toggle in navbar)
 
-## Optional Screenshots (Nice to have)
-
-### 9. mobile-view.png
-- **Page**: Any page
+### 9. mobile-view.png ⭐
+- **Page**: Any page (patient dashboard recommended)
 - **What to capture**: Mobile responsive view
 - **Device**: Use browser dev tools (F12) → Device toolbar
-- **Recommended**: iPhone 13 Pro or similar
-- **Notes**: Shows responsive design
+- **Recommended**: iPhone 13 Pro or similar (375x812)
+- **Show**: Navigation, appointment cards, responsive layout
+- **Notes**: Shows responsive design and touch-friendly UI
 
-### 10. prescription-detail.png
-- **Page**: Prescription detail view
+### 10. prescription-detail.png ⭐
+- **Page**: Prescription detail view (click on a prescription from medications tab)
 - **What to capture**: Complete prescription with medications
-- **Show**: Doctor info, medications list, dates
+- **Show**: Doctor info, medications list with doses, prescription date
+- **Notes**: Should show full prescription details in a card or modal
 
-### 11. messages.png
-- **Page**: Messages/notifications
-- **What to capture**: Messaging interface or notification badge
-- **Show**: Doctor-patient communication
+### 11. messages.png ⭐
+- **Page**: Messages/notifications section
+- **What to capture**: Messaging interface or notification badge in action
+- **Show**: Doctor-patient communication, unread count, message list
+- **Notes**: Capture the notification bell with badge or messages panel open
 
 ## How to Take Screenshots
 
@@ -78,8 +79,8 @@
 2. **Save**: Paste in Paint → Save as PNG
 3. **Rename**: Use the exact filename from the list above
 
-### Chrome DevTools (for mobile)
-1. Press `F12` → Click device icon
+### Chrome DevTools (for mobile screenshot #9)
+1. Press `F12` → Click device icon (or Ctrl+Shift+M)
 2. Select device (iPhone 13 Pro)
 3. Take screenshot using Windows method
 
@@ -88,7 +89,7 @@ Save all screenshots in: `c:\Users\Kaushik\Desktop\HealthCare\screenshots\`
 
 ## After Taking Screenshots
 
-1. Check that all 8 required screenshots are taken
+1. Check that all 11 screenshots are taken
 2. Verify filenames match exactly (including lowercase)
 3. Commit to Git:
    ```bash
@@ -106,7 +107,8 @@ Save all screenshots in: `c:\Users\Kaushik\Desktop\HealthCare\screenshots\`
 - ✅ Full-screen browser (F11) for cleaner shots
 - ✅ Close unnecessary browser tabs
 - ✅ Use light mode for most screenshots (except dark-mode.png)
+- ✅ For mobile view, make sure to show full interface
 
 ---
 
-**Status**: [ ] Complete - Once all screenshots are added, check this box!
+**Status**: [ ] Complete - Once all 11 screenshots are added, check this box!
