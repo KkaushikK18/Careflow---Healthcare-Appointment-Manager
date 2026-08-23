@@ -6,7 +6,7 @@ cmds = ["pnpm install --no-frozen-lockfile"]
 
 [phases.build]
 cmds = [
-  "cd packages/database && pnpm prisma generate && cd ../..",
+  "cd packages/database && pnpm prisma generate && pnpm run build && cd ../..",
   "cd apps/api && pnpm run build"
 ]
 

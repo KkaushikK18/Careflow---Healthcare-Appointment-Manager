@@ -1,6 +1,6 @@
 [build]
 builder = "NIXPACKS"
-buildCommand = "pnpm install --no-frozen-lockfile && cd packages/database && pnpm prisma generate && cd ../.. && cd apps/api && pnpm run build"
+buildCommand = "pnpm install --no-frozen-lockfile && cd packages/database && pnpm prisma generate && pnpm run build && cd ../.. && cd apps/api && pnpm run build"
 
 [deploy]
 startCommand = "cd apps/api && node dist/main.js"
