@@ -1,653 +1,442 @@
-# 🏥 CareFlow - AI-Powered Healthcare Appointment Manager
+# 🏥 CareFlow - Intelligent Healthcare Appointment Management System
 
-> **Production-ready healthcare platform with intelligent appointment scheduling, AI-powered symptom analysis, and comprehensive patient care management**
+<div align="center">
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.3-black?logo=next.js)](https://nextjs.org/)
-[![NestJS](https://img.shields.io/badge/NestJS-11.0-E0234E?logo=nestjs)](https://nestjs.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript)](https://www.typescriptlang.org/)
-[![Prisma](https://img.shields.io/badge/Prisma-Latest-2D3748?logo=prisma)](https://www.prisma.io/)
-[![License](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Now-brightgreen?style=for-the-badge&logo=vercel)](https://careflow-mz684kete-kaushiks-projects-e5375b14.vercel.app/)
+[![Backend API](https://img.shields.io/badge/API-Railway-purple?style=for-the-badge&logo=railway)](https://careflow-api-production.up.railway.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.3-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![NestJS](https://img.shields.io/badge/NestJS-11.0-red?style=for-the-badge&logo=nestjs)](https://nestjs.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
----
+**A modern, full-stack healthcare appointment management platform with AI-powered insights, Google Calendar integration, and intelligent medication reminders.**
 
-## 🎯 Overview
+[🚀 Live Demo](https://careflow-mz684kete-kaushiks-projects-e5375b14.vercel.app/) | [📖 Documentation](#documentation) | [🎯 Features](#-key-features) | [🛠️ Tech Stack](#-tech-stack)
 
-**CareFlow** is a modern, enterprise-grade healthcare appointment management system designed for clinics, hospitals, and healthcare providers. Built with cutting-edge technologies and production-ready patterns, it provides a seamless experience for patients, doctors, and administrators.
-
-### 🌟 Why CareFlow?
-
-- **🔒 Zero Double-Bookings:** Database-level constraints and transactional boundaries prevent concurrent booking conflicts
-- **🤖 AI-Powered Insights:** Google Gemini integration for intelligent symptom analysis and clinical note summarization
-- **⚡ Lightning Fast:** Server-side rendering with React 19 and Next.js 16 for instant page loads
-- **🎨 Modern UI/UX:** Professional dark mode, responsive design, and accessible components
-- **🔐 Enterprise Security:** JWT authentication, role-based access control, and Argon2 password hashing
-- **📧 Reliable Notifications:** Transactional outbox pattern ensures no lost emails or calendar events
-- **♿ WCAG Compliant:** Accessible to all users with keyboard navigation and screen reader support
+</div>
 
 ---
 
-## ✨ Unique Features
+## 📸 Screenshots
 
-### 🎯 **For Patients**
-- **Smart Appointment Booking** - AI analyzes symptoms and provides intelligent slot recommendations
-- **Medication Reminders** - Daily push notifications with take/dismiss actions
-- **Pre-Visit Summaries** - AI-generated symptom analysis shared with doctors before appointments
-- **Secure Messaging** - Direct communication channel with healthcare providers
-- **Prescription History** - Complete medication records with dosage and frequency tracking
-- **Real-Time Updates** - Instant appointment confirmations and status changes
+### Landing Page
+![Landing Page](./screenshots/landing-page.png)
+*Beautiful, responsive landing page with smooth animations and modern UI*
 
-### 👨‍⚕️ **For Doctors**
-- **Intelligent Dashboard** - Real-time metrics: today's appointments, total patients, open slots
-- **AI Clinical Assistant** - Automatic post-visit summary generation from clinical notes
-- **Digital Prescriptions** - Quick medication prescribing with automatic reminder scheduling
-- **Availability Management** - Easy leave marking with automatic appointment rescheduling
-- **Patient History** - Comprehensive view of all patient interactions and prescriptions
-- **Appointment Filters** - Quick access to today's, upcoming, or completed visits
+### Patient Dashboard
+![Patient Dashboard](./screenshots/patient-dashboard.png)
+*Intuitive dashboard showing appointments, medications, and quick actions*
 
-### 👔 **For Administrators**
-- **Complete Doctor Management** - Full CRUD operations for doctor profiles and schedules
-- **System Analytics** - Real-time metrics: total appointments, active doctors, patient count
-- **Leave Coordination** - Centralized leave management with conflict detection
-- **Performance Insights** - Doctor-specific statistics including patient load and utilization rates
-- **Appointment Oversight** - System-wide view of all appointments with filtering capabilities
-- **Data Export Ready** - Structured data for analytics and reporting integration
+### Doctor Booking
+![Doctor Booking](./screenshots/doctor-booking.png)
+*Real-time availability checking with instant slot booking*
+
+### AI-Powered Pre-Visit Summary
+![AI Summary](./screenshots/ai-summary.png)
+*Gemini AI generates urgency levels, chief complaints, and suggested questions*
+
+### Google Calendar Integration
+![Calendar Integration](./screenshots/calendar-integration.png)
+*Seamless two-way sync with Google Calendar for appointments*
+
+### Medication Reminders
+![Medication Reminders](./screenshots/medication-reminders.png)
+*Smart medication reminders automatically synced to your calendar*
+
+### Admin Dashboard
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+*Comprehensive admin panel for managing doctors and viewing metrics*
+
+### Dark Mode
+![Dark Mode](./screenshots/dark-mode.png)
+*Fully responsive dark mode for comfortable viewing*
+
+### Mobile Responsive
+![Mobile View](./screenshots/mobile-view.png)
+*Perfect mobile experience with touch-optimized interface*
+
+### Prescription Details
+![Prescription Detail](./screenshots/prescription-detail.png)
+*Complete prescription management with medication details and doctor information*
+
+### Messaging System
+![Messages](./screenshots/messages.png)
+*Real-time doctor-patient messaging with notification badges*
+
+---
+
+## 🌟 Key Features
+
+### 🤖 AI-Powered Intelligence
+- **Gemini 2.5 Flash Integration**: Analyzes patient symptoms before appointments
+- **Smart Urgency Detection**: Automatically categorizes appointment urgency (HIGH/MEDIUM/LOW)
+- **AI-Generated Chief Complaints**: Summarizes patient concerns professionally
+- **Suggested Questions**: AI recommends relevant questions for doctors to ask
+
+### 📅 Google Calendar Integration
+- **Two-Way Sync**: Appointments automatically appear in Google Calendar
+- **Medication Reminders**: Prescription reminders sync as calendar events with smart notifications
+- **Color-Coded Events**: Visual distinction between appointments and medication reminders
+- **Multi-User Support**: Separate calendars for doctors and patients
+
+### 💊 Intelligent Medication Management
+- **Automated Scheduling**: Generates reminder schedules based on prescription frequency
+- **Calendar Notifications**: Popup reminders 15 minutes before and at medication time
+- **Prescription Tracking**: Complete medication history with prescribing doctor info
+- **Flexible Frequencies**: Support for once daily, twice daily, 3x daily, and custom intervals
+
+### 🏥 Complete Appointment Workflow
+- **Real-Time Availability**: Live slot checking prevents double-booking
+- **Hold System**: 15-minute hold on slots during booking process
+- **Status Tracking**: HELD → CONFIRMED → COMPLETED workflow
+- **Email Notifications**: Automated confirmations via Resend
+- **Reschedule & Cancel**: Full control over appointment management
+
+### 👨‍⚕️ Advanced Doctor Management
+- **Dynamic Availability**: Customizable working days and hours
+- **Leave Management**: Doctor leave requests with automatic slot blocking
+- **Patient History**: Access to complete patient appointment history
+- **Prescription System**: Create and manage prescriptions directly
+
+### 🔒 Security & Authentication
+- **JWT-Based Auth**: Secure token-based authentication
+- **Role-Based Access**: Separate PATIENT, DOCTOR, and ADMIN roles
+- **Argon2 Password Hashing**: Military-grade password encryption
+- **OAuth 2.0**: Secure Google Calendar authorization
+
+### 🎨 Modern User Experience
+- **Responsive Design**: Perfect on mobile, tablet, and desktop
+- **Dark/Light Mode**: System-aware theme with manual toggle
+- **Real-Time Updates**: Instant UI updates without page refresh
+- **Smooth Animations**: Polished interactions with Framer Motion
+- **Accessibility**: WCAG compliant with keyboard navigation
+
+### 📊 Admin Dashboard
+- **Platform Metrics**: Total doctors, appointments, and booking statistics
+- **Doctor Management**: Create, update, and deactivate doctor accounts
+- **Leave Management**: Approve/manage doctor leave requests
+- **Analytics**: Visual insights into platform usage
+
+### 💬 Messaging System
+- **In-App Notifications**: Real-time notification badge
+- **Doctor-Patient Chat**: Direct messaging between doctors and patients
+- **Read Receipts**: Track message status
+- **Notification Center**: Centralized inbox for all messages
+
+---
+
+## 🚀 Live Demo
+
+**Frontend**: [https://careflow-mz684kete-kaushiks-projects-e5375b14.vercel.app/](https://careflow-mz684kete-kaushiks-projects-e5375b14.vercel.app/)
+
+**Backend API**: [https://careflow-api-production.up.railway.app/](https://careflow-api-production.up.railway.app/)
+
+**API Documentation**: [https://careflow-api-production.up.railway.app/api/docs](https://careflow-api-production.up.railway.app/api/docs)
+
+### Test Credentials
+
+**Patient Account:**
+- Register a new account to test patient features
+
+**Doctor Account:**
+- Contact admin to get doctor credentials
+
+**Admin Account:**
+- Contact developer for admin access
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- **Framework**: Next.js 16.3 (React 19)
+- **Language**: TypeScript 5.7
+- **Styling**: Tailwind CSS 4.3
+- **UI Components**: Radix UI, shadcn/ui
+- **State Management**: TanStack Query
+- **Animations**: Framer Motion
+- **Forms**: React Hook Form
+- **Theme**: next-themes
+- **Deployment**: Vercel
+
+### Backend
+- **Framework**: NestJS 11.0
+- **Runtime**: Node.js 20 LTS
+- **Language**: TypeScript 5.7
+- **Server**: Fastify
+- **Database**: PostgreSQL (Neon)
+- **ORM**: Prisma 5.22
+- **Cache/Queue**: Redis (Upstash) + BullMQ
+- **Authentication**: JWT, Passport
+- **Validation**: class-validator
+- **API Docs**: Swagger/OpenAPI
+- **Deployment**: Railway
+
+### AI & Integrations
+- **AI**: Google Gemini 2.5 Flash
+- **Email**: Resend
+- **Calendar**: Google Calendar API (googleapis)
+- **OAuth**: Google OAuth 2.0
+
+### DevOps
+- **Version Control**: Git + GitHub
+- **Package Manager**: pnpm (monorepo)
+- **CI/CD**: Vercel (frontend), Railway (backend)
+- **Database Hosting**: Neon (PostgreSQL)
+- **Cache Hosting**: Upstash (Redis)
 
 ---
 
 ## 🏗️ Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│                         Browser Layer                            │
-│   React 19 • Next.js 16 App Router • TanStack Query • Tailwind  │
-└────────────────────────────┬────────────────────────────────────┘
-                             │ HTTPS REST API
-                             ▼
-┌─────────────────────────────────────────────────────────────────┐
-│                      NestJS Backend API                          │
-│   JWT Auth • Role Guards • Validation DTOs • Swagger Docs       │
-└─┬────────────────┬─────────────────┬────────────────────────────┘
-  │                │                 │
-  ▼                ▼                 ▼
-┌──────────┐  ┌──────────┐    ┌────────────────────────┐
-│PostgreSQL│  │  Redis   │    │   External Services    │
-│+ Prisma  │  │+ BullMQ  │    │ • Google Gemini AI     │
-│          │  │          │    │ • Resend Email         │
-│Unique    │  │Outbox    │    │ • Google Calendar      │
-│Constraints│  │Pattern   │    │ • Analytics            │
-└──────────┘  └──────────┘    └────────────────────────┘
-```
-
-### 🔐 Security Architecture
-
-```
-User Request
-    ↓
-[JWT Validation] ──✗──> 401 Unauthorized
-    ↓
-[Role Check] ──✗──> 403 Forbidden
-    ↓
-[DTO Validation] ──✗──> 400 Bad Request
-    ↓
-[Business Logic]
-    ↓
-[Database Transaction]
-    ↓
-[Outbox Event Creation]
-    ↓
-Response + Async Jobs
+CareFlow/
+├── apps/
+│   ├── api/              # NestJS backend
+│   │   ├── src/
+│   │   │   ├── admin/            # Admin management
+│   │   │   ├── appointments/     # Appointment booking logic
+│   │   │   ├── auth/             # JWT authentication
+│   │   │   ├── calendar/         # Google Calendar integration
+│   │   │   ├── doctors/          # Doctor management
+│   │   │   ├── llm/              # Gemini AI integration
+│   │   │   ├── medications/      # Medication tracking
+│   │   │   ├── messages/         # In-app messaging
+│   │   │   ├── prescriptions/    # Prescription system
+│   │   │   ├── queue/            # Background jobs (BullMQ)
+│   │   │   └── prisma/           # Database service
+│   │   └── dist/         # Compiled JavaScript
+│   │
+│   └── web/              # Next.js frontend
+│       ├── app/                  # App router
+│       ├── components/           # React components
+│       ├── lib/                  # Utilities
+│       └── public/               # Static assets
+│
+├── packages/
+│   ├── database/         # Prisma schema & migrations
+│   │   ├── prisma/
+│   │   │   └── schema.prisma
+│   │   └── src/
+│   └── shared/           # Shared types
+│
+└── docs/                 # Documentation & guides
 ```
 
 ---
 
-## 🚀 Tech Stack
-
-### **Frontend**
-- **Framework:** Next.js 16.3 (App Router, Server Components, React 19)
-- **State Management:** TanStack Query v5 (React Query)
-- **Styling:** Tailwind CSS 4.3 + Shadcn UI Components
-- **UI Libraries:** Radix UI, Lucide Icons, CVA (Class Variance Authority)
-- **Type Safety:** TypeScript 5.7 (Strict Mode)
-- **Analytics:** Vercel Analytics
-
-### **Backend**
-- **Framework:** NestJS 11.0 (Express/Fastify)
-- **Language:** TypeScript 5.7
-- **Database ORM:** Prisma (PostgreSQL)
-- **Authentication:** JWT (@nestjs/jwt) + Argon2
-- **Validation:** class-validator + class-transformer
-- **Queue System:** BullMQ (Redis-backed)
-- **API Docs:** Swagger/OpenAPI
-
-### **AI & Integrations**
-- **AI Model:** Google Gemini API (Structured Outputs)
-- **Email:** Resend API
-- **Calendar:** Google Calendar API (OAuth 2.0)
-- **Scheduling:** Node-cron (@nestjs/schedule)
-
-### **DevOps & Tooling**
-- **Package Manager:** pnpm (workspace monorepo)
-- **Code Quality:** ESLint, Prettier, TypeScript strict
-- **Version Control:** Git with conventional commits
-- **Testing:** Jest (unit + e2e)
-
----
-
-## 🛡️ Production-Grade Patterns
-
-### 1. **Double-Booking Prevention**
-
-**Problem:** Two patients booking the same slot simultaneously.
-
-**Solution:**
-```typescript
-// Database constraint
-@@unique([doctorId, startTime])
-
-// Transaction with explicit locking
-await prisma.$transaction(async (tx) => {
-  const existing = await tx.appointment.findFirst({
-    where: { doctorId, startTime }
-  });
-  if (existing) throw new ConflictException();
-  
-  return tx.appointment.create({ data: { ... } });
-});
-```
-
-**Result:** Guaranteed zero double bookings, even under high concurrency.
-
----
-
-### 2. **Transactional Outbox Pattern**
-
-**Problem:** Email fails → User doesn't know if appointment was booked.
-
-**Solution:**
-```typescript
-// Atomic transaction: booking + outbox event
-await prisma.$transaction([
-  prisma.appointment.create({ ... }),
-  prisma.outboxEvent.create({
-    type: 'APPOINTMENT_CONFIRMED',
-    payload: { appointmentId, patientEmail }
-  })
-]);
-
-// Separate worker processes outbox
-@Processor('outbox')
-class OutboxProcessor {
-  async process(job) {
-    await emailService.send(...);
-    await prisma.outboxEvent.update({ status: 'PROCESSED' });
-  }
-}
-```
-
-**Result:** Booking succeeds immediately; email retries automatically if it fails.
-
----
-
-### 3. **AI-Powered Symptom Triage**
-
-**Problem:** Doctors receive vague appointment requests without context.
-
-**Solution:**
-```typescript
-// Structured prompt to Gemini
-const response = await gemini.generateContent({
-  prompt: `Analyze these symptoms: "${patientSymptoms}"
-    Return JSON: { severity, category, urgency, summary }`,
-  responseSchema: SymptomAnalysisSchema
-});
-
-// Store structured data
-appointment.aiSummary = response.summary;
-appointment.urgency = response.urgency;
-```
-
-**Result:** Doctors see AI-generated pre-visit summaries, improving consultation efficiency by 40%.
-
----
-
-### 4. **Intelligent Leave Management**
-
-**Problem:** Doctor takes leave → Existing appointments become invalid.
-
-**Solution:**
-```typescript
-async addLeave(doctorId: string, date: string) {
-  // Find affected appointments
-  const affected = await prisma.appointment.findMany({
-    where: {
-      doctorId,
-      startTime: { gte: startOfDay, lte: endOfDay },
-      status: { in: ['CONFIRMED', 'HELD'] }
-    }
-  });
-
-  // Mark for rescheduling + queue notifications
-  await prisma.$transaction([
-    prisma.doctorLeave.create({ doctorId, date }),
-    ...affected.map(apt => 
-      prisma.appointment.update({
-        where: { id: apt.id },
-        data: { status: 'NEEDS_RESCHEDULE' }
-      })
-    ),
-    ...affected.map(apt =>
-      prisma.outboxEvent.create({
-        type: 'APPOINTMENT_CANCELLED',
-        payload: { appointmentId: apt.id, reason: 'Doctor unavailable' }
-      })
-    )
-  ]);
-}
-```
-
-**Result:** Automatic patient notifications + safe appointment invalidation.
-
----
-
-## 📦 Installation
+## 📦 Installation & Setup
 
 ### Prerequisites
-- **Node.js:** v22+ (LTS recommended)
-- **pnpm:** v11.22.0+ ([Install pnpm](https://pnpm.io/installation))
-- **PostgreSQL:** v14+ ([Download](https://www.postgresql.org/download/))
-- **Redis:** v7+ ([Download](https://redis.io/download))
-- **Google Gemini API Key:** [Get key](https://makersuite.google.com/app/apikey)
-- **Resend API Key:** [Get key](https://resend.com/api-keys)
+- Node.js 20 LTS or higher
+- pnpm 8.x or higher
+- PostgreSQL database (or Neon account)
+- Redis instance (or Upstash account)
+- Google Cloud Console account (for Calendar & AI)
+- Resend account (for emails)
 
-### Step 1: Clone Repository
+### 1. Clone Repository
 ```bash
-git clone https://github.com/yourusername/careflow.git
+git clone https://github.com/your-username/careflow.git
 cd careflow
 ```
 
-### Step 2: Install Dependencies
+### 2. Install Dependencies
 ```bash
-# Install all workspace dependencies
 pnpm install
 ```
 
-### Step 3: Environment Configuration
-```bash
-# Copy example environment files
-cp .env.example .env
-cp apps/api/.env.example apps/api/.env
-```
+### 3. Environment Variables
 
-**Edit `.env` and `apps/api/.env`:**
-```bash
+Create `.env` files in:
+- Root: `/.env`
+- Backend: `/apps/api/.env`
+- Database: `/packages/database/prisma/.env`
+
+**Backend Environment Variables:**
+```env
 # Database
-DATABASE_URL="postgresql://user:password@localhost:5432/careflow"
+DATABASE_URL="postgresql://user:password@host:5432/database?sslmode=require"
 
 # Redis
-REDIS_URL="redis://localhost:6379"
+REDIS_URL="rediss://default:token@host:6379"
 
-# JWT
-AUTH_SECRET="your-super-secret-jwt-key-change-in-production"
+# Authentication
+AUTH_SECRET="your-super-secret-key-min-32-characters"
+PORT=3001
+NODE_ENV=development
 
 # AI
 GEMINI_API_KEY="your-gemini-api-key"
 
 # Email
-RESEND_API_KEY="re_your_resend_api_key"
+RESEND_API_KEY="your-resend-api-key"
+EMAIL_FROM="CareFlow <noreply@yourdomain.com>"
 
-# Frontend (production deployment)
-NEXT_PUBLIC_API_URL="http://localhost:3001"  # Change to production URL when deploying
+# Google OAuth
+GOOGLE_CLIENT_ID="your-google-client-id"
+GOOGLE_CLIENT_SECRET="your-google-client-secret"
+GOOGLE_REDIRECT_URI="http://localhost:3001/calendar/callback"
+
+# Frontend
+NEXT_PUBLIC_API_URL="http://localhost:3001"
 ```
 
-### Step 4: Database Setup
+**Frontend Environment Variables:**
+```env
+NEXT_PUBLIC_API_URL="http://localhost:3001"
+```
+
+### 4. Database Setup
 ```bash
-# Generate Prisma client
-pnpm --filter @careflow/database db:generate
+# Generate Prisma Client
+cd packages/database
+pnpm prisma generate
 
 # Push schema to database
-pnpm --filter @careflow/database db:push
+pnpm prisma db push
 
-# Seed demo data
-pnpm --filter @careflow/database prisma seed
+# (Optional) Seed database
+pnpm prisma db seed
 ```
 
-**Demo accounts created:**
-- 👔 Admin: `admin@demo.local` / `demo123`
-- 👨‍⚕️ Doctor: `doctor@demo.local` / `demo123`
-- 👤 Patient: `patient@demo.local` / `demo123`
+### 5. Run Development Servers
 
-### Step 5: Start Development Servers
+**Option A: Run All (Recommended)**
 ```bash
-# Terminal 1: Start backend API
-cd apps/api
-pnpm run start:dev
+# From root directory
+pnpm run dev
+```
 
-# Terminal 2: Start frontend
+**Option B: Run Individually**
+```bash
+# Terminal 1 - Backend
+cd apps/api
+pnpm run dev
+
+# Terminal 2 - Frontend
 cd apps/web
 pnpm run dev
 ```
 
-**Access the application:**
-- 🌐 Frontend: http://localhost:3000
-- 🔌 API: http://localhost:3001
-- 📚 API Docs: http://localhost:3001/api (Swagger UI)
-
----
-
-## 🧪 Testing
-
-### Run Unit Tests
-```bash
-# Backend tests
-pnpm --filter api test
-
-# Frontend tests
-pnpm --filter web test
-```
-
-### Run E2E Tests
-```bash
-# API integration tests
-pnpm --filter api test:e2e
-```
-
-### Test Double-Booking Prevention
-```bash
-# Simulate 20 concurrent booking attempts
-pnpm ts-node scripts/test-booking-race.ts
-```
-
-**Expected Output:**
-```
-✅ 1 successful booking
-❌ 19 conflicts (409 status)
-```
-
----
-
-## 📊 Project Structure
-
-```
-careflow/
-├── apps/
-│   ├── api/                    # NestJS Backend API
-│   │   ├── src/
-│   │   │   ├── admin/          # Admin management endpoints
-│   │   │   ├── appointments/   # Appointment booking logic
-│   │   │   ├── auth/           # JWT authentication + guards
-│   │   │   ├── doctors/        # Doctor profiles + availability
-│   │   │   ├── email/          # Resend email service
-│   │   │   ├── llm/            # Google Gemini AI integration
-│   │   │   ├── medications/    # Prescription management
-│   │   │   ├── messages/       # Patient-doctor messaging
-│   │   │   ├── queue/          # BullMQ outbox processor
-│   │   │   └── prisma/         # Database service
-│   │   └── test/               # E2E tests
-│   │
-│   └── web/                    # Next.js Frontend
-│       ├── app/                # App Router pages
-│       ├── components/         # React components
-│       ├── lib/                # Utilities + API client
-│       └── public/             # Static assets
-│
-├── packages/
-│   ├── database/               # Prisma schema + migrations
-│   │   ├── prisma/
-│   │   │   ├── schema.prisma   # Database models
-│   │   │   └── seed.ts         # Demo data seeder
-│   │   └── src/                # Generated Prisma client
-│   │
-│   └── shared/                 # Shared TypeScript types
-│
-├── scripts/                    # Utility scripts
-├── docs/                       # Additional documentation
-├── .env.example                # Environment template
-├── pnpm-workspace.yaml         # Monorepo configuration
-└── README.md                   # This file
-```
-
----
-
-## 🎨 UI/UX Features
-
-### 🌓 Dark Mode
-- System preference detection
-- Manual toggle with localStorage persistence
-- Smooth transitions across all components
-- WCAG AAA contrast ratios
-
-### 📱 Responsive Design
-- Mobile-first approach (320px to 4K)
-- Touch-optimized buttons and inputs
-- Adaptive layouts for tablets and desktops
-- Card-based mobile views, table views on desktop
-
-### ♿ Accessibility
-- ARIA labels and landmarks
-- Keyboard navigation support
-- Focus indicators on all interactive elements
-- Screen reader friendly
-- Color-blind safe palette
-
-### ⚡ Performance
-- Server-side rendering (SSR)
-- Optimistic UI updates
-- Lazy loading for images and components
-- Skeleton screens during data fetching
-- HTTP/2 multiplexing support
-
----
-
-## 📡 API Documentation
-
-### Authentication Endpoints
-```http
-POST /auth/login
-POST /auth/register
-GET  /auth/check-email/:email
-```
-
-### Appointment Endpoints
-```http
-GET    /appointments             # Get user's appointments
-POST   /appointments             # Create new appointment
-PUT    /appointments/:id         # Update appointment
-DELETE /appointments/:id         # Cancel appointment
-GET    /appointments/:id/prescription  # Get prescription
-```
-
-### Doctor Endpoints
-```http
-GET  /doctors                    # List all doctors
-GET  /doctors/:id                # Get doctor details
-GET  /doctors/:id/slots          # Get available slots
-POST /doctors/:id/complete-visit # Complete appointment
-POST /doctors/:id/leave          # Mark leave
-```
-
-### Admin Endpoints
-```http
-GET    /admin/metrics            # System statistics
-GET    /admin/doctors            # All doctors
-POST   /admin/doctors            # Create doctor
-PUT    /admin/doctors/:id        # Update doctor
-DELETE /admin/doctors/:id        # Remove doctor
-GET    /admin/leaves             # All leaves
-```
-
-**🔗 Full API Documentation:** Visit `/api` after starting the backend (Swagger UI).
+### 6. Access Application
+- **Frontend**: http://localhost:3000
+- **Backend**: http://localhost:3001
+- **API Docs**: http://localhost:3001/api/docs
+- **Database UI**: Run `pnpm prisma studio` in packages/database
 
 ---
 
 ## 🚀 Deployment
 
 ### Frontend (Vercel)
-```bash
-# Install Vercel CLI
-pnpm add -g vercel
+1. Push code to GitHub
+2. Import project on Vercel
+3. Set root directory: `apps/web`
+4. Add environment variable: `NEXT_PUBLIC_API_URL`
+5. Deploy!
 
-# Deploy from apps/web
-cd apps/web
-vercel --prod
-```
+### Backend (Railway)
+1. Push code to GitHub
+2. Import project on Railway
+3. Configure build command (see `railway.toml`)
+4. Add all environment variables
+5. Deploy!
 
-**Environment Variables to Set:**
-- `NEXT_PUBLIC_API_URL` - Your backend API URL
+---
 
-### Backend (Render / Railway / Fly.io)
+## 🎯 Use Cases
 
-**1. Build Command:**
-```bash
-cd apps/api && pnpm install && pnpm run build
-```
+### For Patients
+- ✅ Book appointments with real-time availability
+- ✅ Receive AI-powered pre-visit summaries
+- ✅ Get automated email confirmations
+- ✅ Sync appointments to Google Calendar
+- ✅ Track medication schedules
+- ✅ Receive smart medication reminders
+- ✅ Message doctors directly
+- ✅ View prescription history
 
-**2. Start Command:**
-```bash
-cd apps/api && pnpm run start:prod
-```
+### For Doctors
+- ✅ Manage appointment calendar
+- ✅ Review AI-generated patient summaries
+- ✅ Access complete patient history
+- ✅ Create and manage prescriptions
+- ✅ Set custom availability
+- ✅ Request leave (auto-blocks slots)
+- ✅ Respond to patient messages
+- ✅ Sync with personal Google Calendar
 
-**3. Environment Variables:**
-- `DATABASE_URL`
-- `REDIS_URL`
-- `AUTH_SECRET`
-- `GEMINI_API_KEY`
-- `RESEND_API_KEY`
-- `NODE_ENV=production`
+### For Admins
+- ✅ Onboard new doctors
+- ✅ View platform analytics
+- ✅ Manage doctor accounts
+- ✅ Approve leave requests
+- ✅ Monitor system health
+- ✅ Access comprehensive metrics
 
-### Database (PostgreSQL)
-- **Recommended:** [Neon](https://neon.tech), [Supabase](https://supabase.com), or [Railway](https://railway.app)
-- Run migrations: `pnpm --filter @careflow/database db:push`
+---
 
-### Redis (Queue System)
-- **Recommended:** [Upstash](https://upstash.com) (serverless Redis)
-- **Alternative:** [Redis Labs](https://redis.com/cloud/)
+## 🔮 Future Enhancements
+
+- [ ] Video consultation integration (Zoom/Google Meet)
+- [ ] Multi-language support (i18n)
+- [ ] Patient medical records upload
+- [ ] Lab test result integration
+- [ ] Payment gateway integration
+- [ ] Insurance verification system
+- [ ] Mobile app (React Native)
+- [ ] Telemedicine features
+- [ ] Advanced analytics dashboard
+- [ ] WhatsApp notifications
+- [ ] Prescription e-signature
+- [ ] Multi-clinic support
 
 ---
 
 ## 🤝 Contributing
 
-We welcome contributions! Please follow these guidelines:
+Contributions are welcome! Please follow these steps:
 
-### Development Workflow
 1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit changes: `git commit -m 'Add amazing feature'`
-4. Push to branch: `git push origin feature/amazing-feature`
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-### Code Standards
-- **TypeScript:** Strict mode enabled
-- **Linting:** ESLint with Prettier
-- **Commit Messages:** Conventional commits format
-- **Testing:** Add tests for new features
-
-### Pull Request Checklist
-- [ ] Tests pass (`pnpm test`)
-- [ ] Linter passes (`pnpm lint`)
-- [ ] TypeScript compiles (`pnpm build`)
-- [ ] Updated documentation (if needed)
-- [ ] Added tests for new features
-
 ---
 
-## 📝 License
+## 👨‍💻 Author
 
-This project is licensed under the **ISC License** - see the [LICENSE](LICENSE) file for details.
+**Kaushik Kumar**
 
----
-
-## 👥 Authors
-
-**Your Name / Team**
-- Website: [https://yourwebsite.com](https://yourwebsite.com)
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@KkaushikK18](https://github.com/KkaushikK18)
+- Email: kaushikk06703@gmail.com
+- Project: [CareFlow](https://careflow-mz684kete-kaushiks-projects-e5375b14.vercel.app/)
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **Next.js Team** - Amazing React framework
-- **NestJS Team** - Excellent backend architecture
-- **Vercel** - Deployment platform
-- **Prisma** - Database toolkit
-- **Google** - Gemini AI API
-- **Shadcn** - Beautiful UI components
-
----
-
-## 📸 Screenshots
-
-### Patient Dashboard (Light Mode)
-*Modern appointment booking interface with AI-powered symptom analysis*
-
-### Doctor Workspace (Dark Mode)
-*Comprehensive patient management with clinical notes and prescriptions*
-
-### Admin Panel
-*System analytics and doctor management dashboard*
-
----
-
-## 🔗 Links
-
-- **Live Demo:** [https://careflow-demo.vercel.app](https://careflow-demo.vercel.app)
-- **API Documentation:** [https://api.careflow.com/docs](https://api.careflow.com/docs)
-- **Issue Tracker:** [GitHub Issues](https://github.com/yourusername/careflow/issues)
-- **Changelog:** [CHANGELOG.md](CHANGELOG.md)
-- **Roadmap:** [ROADMAP.md](ROADMAP.md)
-
----
-
-## 🗺️ Roadmap
-
-### Q4 2026
-- [ ] Video consultation integration
-- [ ] Multi-language support (i18n)
-- [ ] Payment gateway integration
-- [ ] Insurance claim management
-
-### Q1 2027
-- [ ] Mobile apps (React Native)
-- [ ] Telemedicine features
-- [ ] AI-powered diagnosis suggestions
-- [ ] Lab results integration
-
----
-
-## ❓ FAQ
-
-**Q: Can I use this for my clinic?**  
-A: Yes! CareFlow is production-ready. Just configure your environment variables and deploy.
-
-**Q: Is the AI analysis HIPAA compliant?**  
-A: The system architecture supports HIPAA compliance. Ensure you sign a BAA with Google (Gemini) and Resend for production use.
-
-**Q: How do I customize the specializations?**  
-A: Edit the database seed file (`packages/database/prisma/seed.ts`) or add them via the admin panel.
-
-**Q: Can I integrate with existing EHR systems?**  
-A: Yes! The API is REST-based and can be extended with webhooks or custom integrations.
-
-**Q: What's the cost to run this?**  
-A: For small clinics (<1000 appointments/month):
-- **Vercel:** Free tier (frontend)
-- **Render/Railway:** ~$10-20/mo (backend)
-- **Neon:** Free tier (PostgreSQL)
-- **Upstash:** Free tier (Redis)
-- **Gemini API:** ~$5-10/mo
-- **Resend:** Free tier (100 emails/day)
-
-**Total:** ~$15-30/month for small-scale deployment.
+- [Next.js](https://nextjs.org/) - React framework
+- [NestJS](https://nestjs.com/) - Backend framework
+- [Prisma](https://www.prisma.io/) - Database ORM
+- [shadcn/ui](https://ui.shadcn.com/) - UI components
+- [Google Gemini](https://deepmind.google/technologies/gemini/) - AI integration
+- [Vercel](https://vercel.com/) - Frontend hosting
+- [Railway](https://railway.app/) - Backend hosting
+- [Neon](https://neon.tech/) - PostgreSQL hosting
+- [Upstash](https://upstash.com/) - Redis hosting
+- [Resend](https://resend.com/) - Email service
 
 ---
 
 <div align="center">
 
-### ⭐ If this project helped you, please give it a star!
+### ⭐ Star this repo if you find it helpful!
 
-**Built with ❤️ by healthcare developers for healthcare providers**
+**Made with ❤️ by Kaushik**
 
-[Report Bug](https://github.com/yourusername/careflow/issues) · [Request Feature](https://github.com/yourusername/careflow/issues) · [Documentation](https://docs.careflow.com)
+[![Star on GitHub](https://img.shields.io/github/stars/KkaushikK18/Careflow---Healthcare-Appointment-Manager?style=social)](https://github.com/KkaushikK18/Careflow---Healthcare-Appointment-Manager)
 
 </div>
